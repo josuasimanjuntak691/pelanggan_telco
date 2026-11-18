@@ -24,7 +24,7 @@ def run():
 
 
     #memasukkan data
-    df = pd.read_csv(os.path.join(BASE_DIR,'data.csv    '))
+    df = pd.read_csv(os.path.join(BASE_DIR,'data.csv'))
     st.dataframe(df)
 
 
@@ -54,3 +54,6 @@ def run():
 
 if __name__ == '__main__':
     run()    
+
+
+print("Isi folder:", os.listdir(BASE_DIR))

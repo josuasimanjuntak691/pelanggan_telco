@@ -1,0 +1,9 @@
+streamlit==1.44.0
+pandas 
+numpy
+seaborn
+matplotlib
+pillow
+plotly
+xgboost
+scikit-learn==1.6.1
